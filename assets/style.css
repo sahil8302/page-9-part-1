@@ -1,0 +1,230 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
+
+*{
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    text-decoration: none;
+    box-sizing: border-box;
+    font-family: "DM Sans", sans-serif;
+}
+
+.min-100vh{
+    min-height: 100vh;
+}
+
+.items-center{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    max-width: 1140px;
+    padding-left: 12px;
+    padding-right: 12px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+.row{
+    display: flex;
+    padding-left: -12px;
+    padding-right: -12px;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+    .col-6 {
+      width: 50%;
+      height: 688px;
+      display: flex;
+      justify-content: center;
+      flex-direction: column;
+      padding-right: 50px;
+      
+    }
+
+    
+    .col-6 h2 {
+      font-weight: 700;
+      font-size: 28px;
+      margin-bottom: 15px;
+      color: #1E0E62;
+    }
+
+    .col-6 p {
+      margin-bottom: 20px;
+      line-height: 1.5;
+      color: #8f8fa3;
+      font-size: 14px;
+      max-width: 380px;
+    }
+
+   
+    .contact-info {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      font-weight: 600;
+      font-size: 15px;
+      color: #1E0E62;
+      margin-bottom: 25px;
+    }
+
+    .contact-info svg {
+      vertical-align: middle;
+      margin-right: 10px;
+      fill: #00b894;
+      width: 18px;
+      height: 18px;
+    }
+
+    .contact-info a {
+      text-decoration: none;
+      color: #1E0E62;
+      font-weight: 600;
+    }
+
+
+    
+    .map-info strong {
+      font-weight: 700;
+      font-size: 15px;
+      color:#1E0E62;
+      margin-bottom: 8px;
+      display: block;
+      
+    }
+
+
+    .map-info span {
+      font-size: 13px;
+      color: #a0a0b2;
+      margin-bottom: 10px;
+      display: block;
+    }
+
+    iframe {
+      margin-top: 32px;
+    }
+
+   
+    form {
+      background-color: #fafafa;
+      padding: 30px 25px 40px 25px;
+      border-radius: 10px;
+      max-width: 380px;
+      box-shadow: inset 0 0 8px #eaeaea;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    label {
+      font-weight: 700;
+      font-size: 12px;
+      letter-spacing: 1.5px;
+      color: #1f1f56;
+      margin-bottom: 6px;
+      display: inline-block;
+    }
+
+    input[type="email"],
+    input[type="text"],
+    textarea {
+      width: 100%;
+      border: 1.5px solid #dddde4;
+      border-radius: 20px;
+      padding: 10px 16px;
+      font-size: 14px;
+      font-weight: 400;
+      color: #9d9db3;
+      resize: none;
+      transition: border-color 0.3s ease;
+    }
+
+    textarea {
+      border-radius: 12px;
+      min-height: 170px;
+      padding-top: 10px;
+      line-height: 1.4;
+    }
+
+    input[type="email"]:focus,
+    input[type="text"]:focus,
+    textarea:focus {
+      outline: none;
+      border-color: #1296db;
+      color: #1f1f56;
+    }
+
+    
+    .name-send {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    input[type="text"] {
+      border-radius: 20px;
+      
+    }
+    .flex{
+        display: flex;
+    }
+
+    .btn{
+        padding-left: 12px;
+    }
+
+    button {
+        
+      background-color: #25DAC5;
+      border: none;
+      border-radius: 20px;
+      color: white;
+      padding: 10px 24px;
+      font-weight: 600;
+      font-size: 14px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+      
+    }
+
+    button:hover {
+      background-color: #00b3aa;
+    }
+
+ 
+    @media screen and (max-width: 850px) {
+      section {
+        width: 100%;
+        padding: 30px 20px;
+      }
+      .row {
+        flex-wrap: wrap;
+        flex-direction: column;
+        gap: 50px;
+      }
+      .col-6 {
+        flex-wrap: wrap;
+        width: 100%;
+        text-align: center;
+      }
+      .contact-info {
+        max-width: 100%;
+      }
+      form {
+        max-width: 100%;
+      }
+      .map-image {
+        max-width: 100%;
+        aspect-ratio: auto;
+        height: 200px;
+        object-fit: cover;
+      }
+    }
